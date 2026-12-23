@@ -1,0 +1,75 @@
+[
+  {
+    "id": "DS-100",
+    "name": "Customer Master",
+    "system": "Unity Catalog",
+    "table": "enterprise.customer_master",
+    "status": "Partial",
+    "owner": "Data Steward Team",
+    "domain": "Customer",
+    "description": "Customer reference and identity data.",
+    "technical_metadata": {
+      "columns": [
+        {
+          "name": "customer_id",
+          "type": "string"
+        },
+        {
+          "name": "name",
+          "type": "string"
+        },
+        {
+          "name": "email",
+          "type": "string"
+        }
+      ],
+      "source": "Unity Catalog"
+    }
+  },
+  {
+    "id": "DS-101",
+    "name": "Claims Data",
+    "system": "CDGC",
+    "table": "clinical.claims",
+    "status": "Active",
+    "owner": "Claims Data Office",
+    "domain": "Clinical",
+    "description": "Claims and encounter records",
+    "technical_metadata": {
+      "columns": [
+        {
+          "name": "claim_id",
+          "type": "string"
+        },
+        {
+          "name": "member_id",
+          "type": "string"
+        }
+      ],
+      "source": "Unity Catalog"
+    }
+  },
+  {
+    "id": "DS-102",
+    "name": "Clinical Trial Subjects",
+    "system": "Unity Catalog",
+    "table": "research.trial_subjects",
+    "status": "Remediation",
+    "owner": "Research Data Team",
+    "domain": "Research",
+    "description": "De-identified clinical trial subject data",
+    "technical_metadata": {
+      "columns": [
+        {
+          "name": "subject_id",
+          "type": "string"
+        },
+        {
+          "name": "trial_id",
+          "type": "string"
+        }
+      ],
+      "source": "Unity Catalog"
+    }
+  }
+]

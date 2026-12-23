@@ -1,0 +1,12 @@
+[
+  {
+    "dataset_id": "DS-100",
+    "source": "DS-100",
+    "target_term_id": "TERM-001",
+    "target_domain_id": null,
+    "link_type": "asset_to_term",
+    "basis": "guardrail: Published term, >=85%, same domain",
+    "approval_reference": null,
+    "written_at": "2026-12-18T05:16:49.606364+00:00"
+  }
+]

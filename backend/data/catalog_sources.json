@@ -1,0 +1,4 @@
+[
+  {"id":"SRC-UC-001","name":"Enterprise Databricks Unity Catalog","approved":true,"connection":{"workspace":"takeda-ws","metastore":"enterprise"},"filters":["enterprise.*"],"running_job":null},
+  {"id":"SRC-UC-002","name":"Research Databricks Unity Catalog","approved":true,"connection":{"workspace":"takeda-research","metastore":"research"},"filters":["research.*"],"running_job":null}
+]

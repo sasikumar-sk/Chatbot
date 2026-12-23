@@ -1,0 +1,26 @@
+[
+  {
+    "id": "AP-001",
+    "dataset_id": "DS-100",
+    "dataset_name": "Customer Master",
+    "type": "Metadata approval",
+    "requested_by": "Alex Morgan",
+    "status": "Approved",
+    "summary": "Approve business definition and glossary terms.",
+    "created_at": "2026-12-17T10:00:00Z",
+    "comments": "",
+    "updated_at": "2026-12-17T17:47:26.576108+00:00"
+  },
+  {
+    "id": "AP-002",
+    "dataset_id": "DS-102",
+    "dataset_name": "Clinical Trial Subjects",
+    "type": "Governance exception",
+    "requested_by": "Priya Shah",
+    "status": "Approved",
+    "summary": "Approve controlled access exception.",
+    "created_at": "2026-12-17T11:00:00Z",
+    "comments": "",
+    "updated_at": "2026-12-17T17:57:47.408324+00:00"
+  }
+]

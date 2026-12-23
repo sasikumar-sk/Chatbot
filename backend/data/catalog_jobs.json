@@ -1,0 +1,254 @@
+[
+  {
+    "id": "JOB-ddc7dd8b",
+    "source_id": "SRC-UC-001",
+    "source_name": "Enterprise Databricks Unity Catalog",
+    "status": "Completed",
+    "capabilities": [
+      "metadata_extraction"
+    ],
+    "full_extraction": true,
+    "counts": {
+      "tables": 1,
+      "views": 0,
+      "columns": 3
+    },
+    "started_at": "2026-12-18T05:14:24.644430+00:00",
+    "finished_at": "2026-12-18T05:14:24.644449+00:00",
+    "log_reference": null
+  },
+  {
+    "id": "JOB-83d465ad",
+    "source_id": "SRC-UC-001",
+    "source_name": "Enterprise Databricks Unity Catalog",
+    "status": "Completed",
+    "capabilities": [
+      "metadata_extraction"
+    ],
+    "full_extraction": true,
+    "counts": {
+      "tables": 1,
+      "views": 0,
+      "columns": 3
+    },
+    "started_at": "2026-12-18T05:14:33.773049+00:00",
+    "finished_at": "2026-12-18T05:14:33.773087+00:00",
+    "log_reference": null
+  },
+  {
+    "id": "JOB-921da69d",
+    "source_id": "SRC-UC-001",
+    "source_name": "Enterprise Databricks Unity Catalog",
+    "status": "Completed",
+    "capabilities": [
+      "metadata_extraction"
+    ],
+    "full_extraction": true,
+    "counts": {
+      "tables": 1,
+      "views": 0,
+      "columns": 3
+    },
+    "started_at": "2026-12-18T05:16:49.545902+00:00",
+    "finished_at": "2026-12-18T05:16:49.545920+00:00",
+    "log_reference": null
+  },
+  {
+    "id": "JOB-39d4114f",
+    "source_id": "SRC-UC-001",
+    "source_name": "Enterprise Databricks Unity Catalog",
+    "status": "Completed",
+    "capabilities": [
+      "metadata_extraction"
+    ],
+    "full_extraction": true,
+    "counts": {
+      "tables": 1,
+      "views": 0,
+      "columns": 3
+    },
+    "started_at": "2026-12-18T05:18:54.212677+00:00",
+    "finished_at": "2026-12-18T05:18:54.212695+00:00",
+    "log_reference": null
+  },
+  {
+    "id": "JOB-cf7b9756",
+    "source_id": "SRC-UC-001",
+    "source_name": "Enterprise Databricks Unity Catalog",
+    "status": "Completed",
+    "capabilities": [
+      "metadata_extraction"
+    ],
+    "full_extraction": true,
+    "counts": {
+      "tables": 1,
+      "views": 0,
+      "columns": 3
+    },
+    "started_at": "2026-12-18T05:19:52.866106+00:00",
+    "finished_at": "2026-12-18T05:19:52.866124+00:00",
+    "log_reference": null
+  },
+  {
+    "id": "JOB-39559813",
+    "source_id": "SRC-UC-001",
+    "source_name": "Enterprise Databricks Unity Catalog",
+    "status": "Completed",
+    "capabilities": [
+      "metadata_extraction"
+    ],
+    "full_extraction": true,
+    "counts": {
+      "tables": 1,
+      "views": 0,
+      "columns": 3
+    },
+    "started_at": "2026-12-18T05:21:33.583113+00:00",
+    "finished_at": "2026-12-18T05:21:33.583135+00:00",
+    "log_reference": null
+  },
+  {
+    "id": "JOB-a19a91ab",
+    "source_id": "SRC-UC-001",
+    "source_name": "Enterprise Databricks Unity Catalog",
+    "status": "Completed",
+    "capabilities": [
+      "metadata_extraction"
+    ],
+    "full_extraction": true,
+    "counts": {
+      "tables": 1,
+      "views": 0,
+      "columns": 3
+    },
+    "started_at": "2026-12-18T05:23:07.570086+00:00",
+    "finished_at": "2026-12-18T05:23:07.570116+00:00",
+    "log_reference": null
+  },
+  {
+    "id": "JOB-30d89dfe",
+    "source_id": "SRC-UC-001",
+    "source_name": "Enterprise Databricks Unity Catalog",
+    "status": "Completed",
+    "capabilities": [
+      "metadata_extraction"
+    ],
+    "full_extraction": true,
+    "counts": {
+      "tables": 1,
+      "views": 0,
+      "columns": 3
+    },
+    "started_at": "2026-12-18T05:24:48.490914+00:00",
+    "finished_at": "2026-12-18T05:24:48.490993+00:00",
+    "log_reference": null
+  },
+  {
+    "id": "JOB-934a7262",
+    "source_id": "SRC-UC-001",
+    "source_name": "Enterprise Databricks Unity Catalog",
+    "status": "Completed",
+    "capabilities": [
+      "metadata_extraction"
+    ],
+    "full_extraction": true,
+    "counts": {
+      "tables": 1,
+      "views": 0,
+      "columns": 3
+    },
+    "started_at": "2026-12-18T05:25:07.464806+00:00",
+    "finished_at": "2026-12-18T05:25:07.464825+00:00",
+    "log_reference": null
+  },
+  {
+    "id": "JOB-e960983a",
+    "source_id": "SRC-UC-001",
+    "source_name": "Enterprise Databricks Unity Catalog",
+    "status": "Completed",
+    "capabilities": [
+      "metadata_extraction"
+    ],
+    "full_extraction": true,
+    "counts": {
+      "tables": 1,
+      "views": 0,
+      "columns": 3
+    },
+    "started_at": "2026-12-18T05:30:28.688181+00:00",
+    "finished_at": "2026-12-18T05:30:28.688212+00:00",
+    "log_reference": null
+  },
+  {
+    "id": "JOB-c69e4e47",
+    "source_id": "SRC-UC-001",
+    "source_name": "Enterprise Databricks Unity Catalog",
+    "status": "Completed",
+    "capabilities": [
+      "metadata_extraction"
+    ],
+    "full_extraction": true,
+    "counts": {
+      "tables": 1,
+      "views": 0,
+      "columns": 3
+    },
+    "started_at": "2026-12-18T05:31:10.843016+00:00",
+    "finished_at": "2026-12-18T05:31:10.843037+00:00",
+    "log_reference": null
+  },
+  {
+    "id": "JOB-fd16fa1f",
+    "source_id": "SRC-UC-001",
+    "source_name": "Enterprise Databricks Unity Catalog",
+    "status": "Completed",
+    "capabilities": [
+      "metadata_extraction"
+    ],
+    "full_extraction": true,
+    "counts": {
+      "tables": 1,
+      "views": 0,
+      "columns": 3
+    },
+    "started_at": "2026-12-18T06:04:34.033500+00:00",
+    "finished_at": "2026-12-18T06:04:34.033527+00:00",
+    "log_reference": null
+  },
+  {
+    "id": "JOB-c989c987",
+    "source_id": "SRC-UC-001",
+    "source_name": "Enterprise Databricks Unity Catalog",
+    "status": "Completed",
+    "capabilities": [
+      "metadata_extraction"
+    ],
+    "full_extraction": true,
+    "counts": {
+      "tables": 1,
+      "views": 0,
+      "columns": 3
+    },
+    "started_at": "2026-12-18T06:04:47.826105+00:00",
+    "finished_at": "2026-12-18T06:04:47.826129+00:00",
+    "log_reference": null
+  },
+  {
+    "id": "JOB-bb3e53c4",
+    "source_id": "SRC-UC-001",
+    "source_name": "Enterprise Databricks Unity Catalog",
+    "status": "Completed",
+    "capabilities": [
+      "metadata_extraction"
+    ],
+    "full_extraction": true,
+    "counts": {
+      "tables": 1,
+      "views": 0,
+      "columns": 3
+    },
+    "started_at": "2026-12-18T06:23:45.913059+00:00",
+    "finished_at": "2026-12-18T06:23:45.913097+00:00",
+    "log_reference": null
+  }
+]

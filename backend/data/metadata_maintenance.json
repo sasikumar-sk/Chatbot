@@ -1,0 +1,23 @@
+[
+  {
+    "target": "DS-100",
+    "attribute": "description",
+    "status": "rejected",
+    "reason": "Recorded approval or permitted guardrail missing",
+    "before": "Customer reference and identity data",
+    "after": null,
+    "approval_reference": null
+  },
+  {
+    "target": "DS-100",
+    "attribute": "description",
+    "status": "written",
+    "before": "Customer reference and identity data",
+    "after": "Customer reference and identity data.",
+    "approval_reference": null,
+    "basis": "guardrail",
+    "writer": "mock-cdgc-write-service",
+    "timestamp": "2026-12-18T05:31:11.287624+00:00",
+    "request_id": null
+  }
+]

@@ -1,0 +1,1356 @@
+[
+  {
+    "id": "WF-a56453a8",
+    "type": "Onboarding",
+    "dataset_id": "DS-NEW",
+    "dataset_name": "Product Master",
+    "status": "Pending approval",
+    "stage": "Governed",
+    "history": [
+      {
+        "stage": "Discovery",
+        "status": "Started",
+        "timestamp": "2026-12-17T16:51:51.668158+00:00"
+      },
+      {
+        "stage": "Discovered",
+        "status": "In progress",
+        "timestamp": "2026-12-17T17:57:51.582440+00:00",
+        "capability": "CAT-03"
+      },
+      {
+        "stage": "Profiled",
+        "status": "In progress",
+        "timestamp": "2026-12-17T17:57:53.015585+00:00",
+        "capability": "CAT-08"
+      },
+      {
+        "stage": "Gap Assessment",
+        "status": "In progress",
+        "timestamp": "2026-12-17T17:57:54.448496+00:00",
+        "capability": "CAT-02"
+      },
+      {
+        "stage": "Evidence",
+        "status": "In progress",
+        "timestamp": "2026-12-17T17:57:56.493850+00:00",
+        "capability": "CAT-09/CAT-10"
+      },
+      {
+        "stage": "Ownership",
+        "status": "In progress",
+        "timestamp": "2026-12-17T17:57:57.480244+00:00",
+        "capability": "CAT-07"
+      },
+      {
+        "stage": "Contextual",
+        "status": "In progress",
+        "timestamp": "2026-12-17T17:57:58.385342+00:00",
+        "capability": "CAT-04/CAT-05/CAT-06"
+      },
+      {
+        "stage": "Governed",
+        "status": "Pending approval",
+        "timestamp": "2026-12-17T17:57:59.172533+00:00",
+        "capability": "CAT-12"
+      }
+    ],
+    "updated_at": "2026-12-17T17:57:59.172592+00:00",
+    "readiness": "Governed"
+  },
+  {
+    "id": "WF-2da58e8b",
+    "type": "Remediation",
+    "dataset_id": "DS-100",
+    "dataset_name": "Customer Master",
+    "status": "Pending approval",
+    "stage": "Governed",
+    "history": [
+      {
+        "stage": "Gap Assessment",
+        "status": "Started",
+        "timestamp": "2026-12-17T16:51:51.692984+00:00"
+      },
+      {
+        "stage": "Evidence",
+        "status": "In progress",
+        "timestamp": "2026-12-17T17:57:45.539156+00:00",
+        "capability": "CAT-09/CAT-10"
+      },
+      {
+        "stage": "Ownership",
+        "status": "In progress",
+        "timestamp": "2026-12-17T17:57:46.234698+00:00",
+        "capability": "CAT-07"
+      },
+      {
+        "stage": "Contextual",
+        "status": "In progress",
+        "timestamp": "2026-12-17T17:57:46.767374+00:00",
+        "capability": "CAT-04/CAT-05/CAT-06"
+      },
+      {
+        "stage": "Governed",
+        "status": "Pending approval",
+        "timestamp": "2026-12-17T17:57:46.982126+00:00",
+        "capability": "CAT-12"
+      }
+    ],
+    "updated_at": "2026-12-17T17:57:46.982170+00:00",
+    "readiness": "Governed"
+  },
+  {
+    "id": "WF-a90400fb",
+    "type": "Onboarding",
+    "dataset_id": "DS-NEW",
+    "dataset_name": "Product Master",
+    "status": "In progress",
+    "stage": "Discovered",
+    "history": [
+      {
+        "stage": "Discovery",
+        "status": "Started",
+        "timestamp": "2026-12-17T17:28:13.227690+00:00"
+      },
+      {
+        "stage": "Discovered",
+        "status": "In progress",
+        "timestamp": "2026-12-17T17:57:44.421781+00:00",
+        "capability": "CAT-03"
+      }
+    ],
+    "updated_at": "2026-12-17T17:57:44.421838+00:00",
+    "readiness": "Discovered"
+  },
+  {
+    "id": "WF-c8c98b9a",
+    "type": "Remediation",
+    "dataset_id": "DS-100",
+    "dataset_name": "Customer Master",
+    "status": "In progress",
+    "stage": "Gap Assessment",
+    "history": [
+      {
+        "stage": "Gap Assessment",
+        "status": "Started",
+        "timestamp": "2026-12-17T17:28:13.247611+00:00"
+      }
+    ],
+    "updated_at": "2026-12-17T17:28:13.247629+00:00"
+  },
+  {
+    "id": "WF-2e5d4d54",
+    "type": "Onboarding",
+    "dataset_id": "DS-100",
+    "dataset_name": "Customer Master",
+    "status": "In progress",
+    "stage": "Profiled",
+    "readiness": "Profiled",
+    "history": [
+      {
+        "stage": "Discovery",
+        "status": "Started",
+        "timestamp": "2026-12-17T17:30:35.909040+00:00"
+      },
+      {
+        "stage": "Discovered",
+        "status": "In progress",
+        "timestamp": "2026-12-18T04:56:21.982784+00:00",
+        "capability": "CAT-03"
+      },
+      {
+        "stage": "Profiled",
+        "status": "In progress",
+        "timestamp": "2026-12-18T04:56:23.657274+00:00",
+        "capability": "CAT-08"
+      }
+    ],
+    "updated_at": "2026-12-18T04:56:23.657287+00:00",
+    "stage_outputs": {
+      "Discovered": {
+        "capability": "CAT-03",
+        "summary": "Technical metadata acquired",
+        "timestamp": "2026-12-18T04:56:21.982753+00:00",
+        "mode": "SIMULATED"
+      },
+      "Profiled": {
+        "capability": "CAT-08",
+        "summary": "Governance requirements identified",
+        "timestamp": "2026-12-18T04:56:23.657243+00:00",
+        "mode": "SIMULATED"
+      }
+    },
+    "next_action": "Continue to the next onboarding stage"
+  },
+  {
+    "id": "WF-732d5101",
+    "type": "Onboarding",
+    "dataset_id": "DS-100",
+    "dataset_name": "Customer Master",
+    "status": "In progress",
+    "stage": "Discovery",
+    "readiness": "Discovered",
+    "history": [
+      {
+        "stage": "Discovery",
+        "status": "Started",
+        "timestamp": "2026-12-17T17:31:02.044379+00:00"
+      }
+    ],
+    "updated_at": "2026-12-17T17:31:02.044387+00:00"
+  },
+  {
+    "id": "WF-e21cf56a",
+    "type": "Onboarding",
+    "dataset_id": null,
+    "dataset_name": "New Dataset",
+    "status": "In progress",
+    "stage": "Profiled",
+    "readiness": "Profiled",
+    "history": [
+      {
+        "stage": "Discovery",
+        "status": "Started",
+        "timestamp": "2026-12-17T17:31:48.853629+00:00"
+      },
+      {
+        "stage": "Discovered",
+        "status": "In progress",
+        "timestamp": "2026-12-18T04:56:21.005664+00:00",
+        "capability": "CAT-03"
+      },
+      {
+        "stage": "Profiled",
+        "status": "In progress",
+        "timestamp": "2026-12-18T05:30:50.018414+00:00",
+        "capability": "CAT-08"
+      }
+    ],
+    "updated_at": "2026-12-18T05:30:50.018432+00:00",
+    "stage_outputs": {
+      "Discovered": {
+        "capability": "CAT-03",
+        "summary": "Technical metadata acquired",
+        "timestamp": "2026-12-18T04:56:21.005637+00:00",
+        "mode": "SIMULATED"
+      },
+      "Profiled": {
+        "capability": "CAT-08",
+        "summary": "Governance requirements identified",
+        "timestamp": "2026-12-18T05:30:50.018370+00:00",
+        "mode": "SIMULATED"
+      }
+    },
+    "next_action": "Continue to the next onboarding stage"
+  },
+  {
+    "id": "WF-e6cf6569",
+    "type": "Onboarding",
+    "dataset_id": "DS-100",
+    "dataset_name": "Customer Master",
+    "status": "In progress",
+    "stage": "Discovery",
+    "readiness": "Discovered",
+    "history": [
+      {
+        "stage": "Discovery",
+        "status": "Started",
+        "timestamp": "2026-12-17T17:33:12.045489+00:00"
+      }
+    ],
+    "updated_at": "2026-12-17T17:33:12.045521+00:00"
+  },
+  {
+    "id": "WF-b9ccde1b",
+    "type": "Onboarding",
+    "dataset_id": "DS-NEW",
+    "dataset_name": "Product Master",
+    "status": "In progress",
+    "stage": "Discovery",
+    "history": [
+      {
+        "stage": "Discovery",
+        "status": "Started",
+        "timestamp": "2026-12-17T17:39:25.773116+00:00"
+      }
+    ],
+    "updated_at": "2026-12-17T17:39:25.773136+00:00"
+  },
+  {
+    "id": "WF-620ffab0",
+    "type": "Remediation",
+    "dataset_id": "DS-100",
+    "dataset_name": "Customer Master",
+    "status": "In progress",
+    "stage": "Evidence",
+    "history": [
+      {
+        "stage": "Gap Assessment",
+        "status": "Started",
+        "timestamp": "2026-12-17T17:39:25.800570+00:00"
+      },
+      {
+        "stage": "Evidence",
+        "status": "In progress",
+        "timestamp": "2026-12-17T17:56:37.109301+00:00",
+        "capability": "CAT-09/CAT-10"
+      }
+    ],
+    "updated_at": "2026-12-17T17:56:37.109336+00:00",
+    "readiness": "Evidence"
+  },
+  {
+    "id": "WF-2c1ee687",
+    "type": "Onboarding",
+    "dataset_id": "DS-100",
+    "dataset_name": "Customer Master",
+    "status": "In progress",
+    "stage": "Profiled",
+    "readiness": "Profiled",
+    "history": [
+      {
+        "stage": "Discovery",
+        "status": "Started",
+        "timestamp": "2026-12-17T17:39:36.447328+00:00"
+      },
+      {
+        "stage": "Discovered",
+        "status": "In progress",
+        "timestamp": "2026-12-17T17:43:00.632854+00:00",
+        "capability": "CAT-03"
+      },
+      {
+        "stage": "Profiled",
+        "status": "In progress",
+        "timestamp": "2026-12-17T17:51:31.260347+00:00",
+        "capability": "CAT-08"
+      }
+    ],
+    "updated_at": "2026-12-17T17:51:31.260383+00:00"
+  },
+  {
+    "id": "WF-7b4864e7",
+    "type": "Onboarding",
+    "dataset_id": "DS-100",
+    "dataset_name": "Customer Master",
+    "status": "In progress",
+    "stage": "Gap Assessment",
+    "readiness": "Gap Assessment",
+    "history": [
+      {
+        "stage": "Discovery",
+        "status": "Started",
+        "timestamp": "2026-12-17T17:43:26.755375+00:00"
+      },
+      {
+        "stage": "Discovered",
+        "status": "In progress",
+        "timestamp": "2026-12-17T17:51:27.619415+00:00",
+        "capability": "CAT-03"
+      },
+      {
+        "stage": "Profiled",
+        "status": "In progress",
+        "timestamp": "2026-12-17T17:51:28.645788+00:00",
+        "capability": "CAT-08"
+      },
+      {
+        "stage": "Gap Assessment",
+        "status": "In progress",
+        "timestamp": "2026-12-17T17:51:29.753146+00:00",
+        "capability": "CAT-02"
+      }
+    ],
+    "updated_at": "2026-12-17T17:51:29.753204+00:00"
+  },
+  {
+    "id": "WF-6b7bb04a",
+    "type": "Onboarding",
+    "dataset_id": "DS-100",
+    "dataset_name": "Customer Master",
+    "status": "In progress",
+    "stage": "Discovered",
+    "readiness": "Discovered",
+    "history": [
+      {
+        "stage": "Discovery",
+        "status": "Started",
+        "timestamp": "2026-12-17T17:43:35.002168+00:00"
+      },
+      {
+        "stage": "Discovered",
+        "status": "In progress",
+        "timestamp": "2026-12-17T17:43:39.592681+00:00",
+        "capability": "CAT-03"
+      }
+    ],
+    "updated_at": "2026-12-17T17:43:39.592718+00:00"
+  },
+  {
+    "id": "WF-8d4ef433",
+    "type": "Onboarding",
+    "dataset_id": "DS-100",
+    "dataset_name": "Customer Master",
+    "status": "In progress",
+    "stage": "Evidence",
+    "readiness": "Evidence",
+    "history": [
+      {
+        "stage": "Discovery",
+        "status": "Started",
+        "timestamp": "2026-12-17T17:47:43.119506+00:00"
+      },
+      {
+        "stage": "Discovered",
+        "status": "In progress",
+        "timestamp": "2026-12-17T17:47:58.472978+00:00",
+        "capability": "CAT-03"
+      },
+      {
+        "stage": "Profiled",
+        "status": "In progress",
+        "timestamp": "2026-12-17T17:48:08.235246+00:00",
+        "capability": "CAT-08"
+      },
+      {
+        "stage": "Gap Assessment",
+        "status": "In progress",
+        "timestamp": "2026-12-17T17:51:22.186031+00:00",
+        "capability": "CAT-02"
+      },
+      {
+        "stage": "Evidence",
+        "status": "In progress",
+        "timestamp": "2026-12-17T17:51:24.465422+00:00",
+        "capability": "CAT-09/CAT-10"
+      }
+    ],
+    "updated_at": "2026-12-17T17:51:24.465449+00:00"
+  },
+  {
+    "id": "WF-d4dc5fd2",
+    "type": "Onboarding",
+    "dataset_id": "DS-NEW",
+    "dataset_name": "Product Master",
+    "status": "In progress",
+    "stage": "Discovery",
+    "history": [
+      {
+        "stage": "Discovery",
+        "status": "Started",
+        "timestamp": "2026-12-17T17:55:53.399670+00:00"
+      }
+    ],
+    "updated_at": "2026-12-17T17:55:53.399692+00:00"
+  },
+  {
+    "id": "WF-b453a4fa",
+    "type": "Remediation",
+    "dataset_id": "DS-100",
+    "dataset_name": "Customer Master",
+    "status": "In progress",
+    "stage": "Gap Assessment",
+    "history": [
+      {
+        "stage": "Gap Assessment",
+        "status": "Started",
+        "timestamp": "2026-12-17T17:55:53.424906+00:00"
+      }
+    ],
+    "updated_at": "2026-12-17T17:55:53.424925+00:00"
+  },
+  {
+    "id": "WF-acb1463b",
+    "type": "Onboarding",
+    "dataset_id": "DS-100",
+    "dataset_name": "Customer Master",
+    "status": "In progress",
+    "stage": "Discovered",
+    "readiness": "Discovered",
+    "history": [
+      {
+        "stage": "Discovery",
+        "status": "Started",
+        "timestamp": "2026-12-17T17:56:22.288895+00:00"
+      },
+      {
+        "stage": "Discovered",
+        "status": "In progress",
+        "timestamp": "2026-12-17T17:56:27.531386+00:00",
+        "capability": "CAT-03"
+      }
+    ],
+    "updated_at": "2026-12-17T17:56:27.531411+00:00"
+  },
+  {
+    "id": "WF-93ccd981",
+    "type": "Onboarding",
+    "dataset_id": "DS-100",
+    "dataset_name": "Customer Master",
+    "status": "In progress",
+    "stage": "Profiled",
+    "readiness": "Profiled",
+    "history": [
+      {
+        "stage": "Discovery",
+        "status": "Started",
+        "timestamp": "2026-12-17T17:56:31.402649+00:00"
+      },
+      {
+        "stage": "Discovered",
+        "status": "In progress",
+        "timestamp": "2026-12-17T17:56:33.124672+00:00",
+        "capability": "CAT-03"
+      },
+      {
+        "stage": "Profiled",
+        "status": "In progress",
+        "timestamp": "2026-12-17T17:57:18.165144+00:00",
+        "capability": "CAT-08"
+      }
+    ],
+    "updated_at": "2026-12-17T17:57:18.165312+00:00"
+  },
+  {
+    "id": "WF-da6b00c6",
+    "type": "Onboarding",
+    "dataset_id": "DS-NEW",
+    "dataset_name": "Product Master",
+    "status": "In progress",
+    "stage": "Discovery",
+    "history": [
+      {
+        "stage": "Discovery",
+        "status": "Started",
+        "timestamp": "2026-12-17T17:59:30.741165+00:00"
+      }
+    ],
+    "updated_at": "2026-12-17T17:59:30.741183+00:00"
+  },
+  {
+    "id": "WF-40285d53",
+    "type": "Remediation",
+    "dataset_id": "DS-100",
+    "dataset_name": "Customer Master",
+    "status": "In progress",
+    "stage": "Gap Assessment",
+    "history": [
+      {
+        "stage": "Gap Assessment",
+        "status": "Started",
+        "timestamp": "2026-12-17T17:59:30.759725+00:00"
+      }
+    ],
+    "updated_at": "2026-12-17T17:59:30.759744+00:00"
+  },
+  {
+    "id": "WF-78a6b4af",
+    "type": "Onboarding",
+    "dataset_id": "DS-100",
+    "dataset_name": "Customer Master",
+    "status": "Pending approval",
+    "stage": "Governed",
+    "readiness": "Governed",
+    "history": [
+      {
+        "stage": "Discovery",
+        "status": "Started",
+        "timestamp": "2026-12-18T04:56:12.724149+00:00"
+      },
+      {
+        "stage": "Discovered",
+        "status": "In progress",
+        "timestamp": "2026-12-18T04:56:15.523963+00:00",
+        "capability": "CAT-03"
+      },
+      {
+        "stage": "Profiled",
+        "status": "In progress",
+        "timestamp": "2026-12-18T04:56:17.790592+00:00",
+        "capability": "CAT-08"
+      },
+      {
+        "stage": "Gap Assessment",
+        "status": "In progress",
+        "timestamp": "2026-12-18T05:03:03.573262+00:00",
+        "capability": "CAT-02"
+      },
+      {
+        "stage": "Evidence",
+        "status": "In progress",
+        "timestamp": "2026-12-18T05:03:05.812811+00:00",
+        "capability": "CAT-09/CAT-10"
+      },
+      {
+        "stage": "Ownership",
+        "status": "In progress",
+        "timestamp": "2026-12-18T05:03:07.661027+00:00",
+        "capability": "CAT-07"
+      },
+      {
+        "stage": "Contextual",
+        "status": "In progress",
+        "timestamp": "2026-12-18T05:03:11.229958+00:00",
+        "capability": "CAT-04/CAT-05/CAT-06"
+      },
+      {
+        "stage": "Governed",
+        "status": "Pending approval",
+        "timestamp": "2026-12-18T05:03:13.562110+00:00",
+        "capability": "CAT-12"
+      }
+    ],
+    "updated_at": "2026-12-18T05:03:13.562123+00:00",
+    "stage_outputs": {
+      "Discovered": {
+        "capability": "CAT-03",
+        "summary": "Technical metadata acquired",
+        "timestamp": "2026-12-18T04:56:15.523935+00:00",
+        "mode": "SIMULATED"
+      },
+      "Profiled": {
+        "capability": "CAT-08",
+        "summary": "Governance requirements identified",
+        "timestamp": "2026-12-18T04:56:17.790569+00:00",
+        "mode": "SIMULATED"
+      },
+      "Gap Assessment": {
+        "capability": "CAT-02",
+        "summary": "Metadata gaps assessed",
+        "timestamp": "2026-12-18T05:03:03.573233+00:00",
+        "mode": "SIMULATED"
+      },
+      "Evidence": {
+        "capability": "CAT-09/CAT-10",
+        "summary": "Lineage and data quality evidence collected",
+        "timestamp": "2026-12-18T05:03:05.812787+00:00",
+        "mode": "SIMULATED"
+      },
+      "Ownership": {
+        "capability": "CAT-07",
+        "summary": "Ownership confirmed",
+        "timestamp": "2026-12-18T05:03:07.661003+00:00",
+        "mode": "SIMULATED"
+      },
+      "Contextual": {
+        "capability": "CAT-04/CAT-05/CAT-06",
+        "summary": "Business context associated",
+        "timestamp": "2026-12-18T05:03:11.229936+00:00",
+        "mode": "SIMULATED"
+      },
+      "Governed": {
+        "capability": "CAT-12",
+        "summary": "Governed classifications maintained",
+        "timestamp": "2026-12-18T05:03:13.562086+00:00",
+        "mode": "SIMULATED"
+      }
+    },
+    "next_action": "Approve governed classifications in Approval Centre"
+  },
+  {
+    "id": "WF-cc845b76",
+    "type": "Onboarding",
+    "dataset_id": "DS-NEW",
+    "dataset_name": "Product Master",
+    "status": "In progress",
+    "stage": "Discovery",
+    "history": [
+      {
+        "stage": "Discovery",
+        "status": "Started",
+        "timestamp": "2026-12-18T05:10:10.307042+00:00"
+      }
+    ],
+    "updated_at": "2026-12-18T05:10:10.307074+00:00"
+  },
+  {
+    "id": "WF-5d324f5c",
+    "type": "Remediation",
+    "dataset_id": "DS-100",
+    "dataset_name": "Customer Master",
+    "status": "In progress",
+    "stage": "Gap Assessment",
+    "history": [
+      {
+        "stage": "Gap Assessment",
+        "status": "Started",
+        "timestamp": "2026-12-18T05:10:10.325933+00:00"
+      }
+    ],
+    "updated_at": "2026-12-18T05:10:10.325952+00:00"
+  },
+  {
+    "id": "WF-6411b0a9",
+    "type": "Onboarding",
+    "dataset_id": "DS-NEW",
+    "dataset_name": "Product Master",
+    "status": "In progress",
+    "stage": "Discovery",
+    "history": [
+      {
+        "stage": "Discovery",
+        "status": "Started",
+        "timestamp": "2026-12-18T05:10:42.548516+00:00"
+      }
+    ],
+    "updated_at": "2026-12-18T05:10:42.548536+00:00"
+  },
+  {
+    "id": "WF-20de5003",
+    "type": "Remediation",
+    "dataset_id": "DS-100",
+    "dataset_name": "Customer Master",
+    "status": "In progress",
+    "stage": "Gap Assessment",
+    "history": [
+      {
+        "stage": "Gap Assessment",
+        "status": "Started",
+        "timestamp": "2026-12-18T05:10:42.583983+00:00"
+      }
+    ],
+    "updated_at": "2026-12-18T05:10:42.584003+00:00"
+  },
+  {
+    "id": "WF-ae6b779b",
+    "type": "Onboarding",
+    "dataset_id": "DS-NEW",
+    "dataset_name": "Product Master",
+    "status": "In progress",
+    "stage": "Discovery",
+    "history": [
+      {
+        "stage": "Discovery",
+        "status": "Started",
+        "timestamp": "2026-12-18T05:11:47.516640+00:00"
+      }
+    ],
+    "updated_at": "2026-12-18T05:11:47.516660+00:00"
+  },
+  {
+    "id": "WF-4deeb6b4",
+    "type": "Remediation",
+    "dataset_id": "DS-100",
+    "dataset_name": "Customer Master",
+    "status": "In progress",
+    "stage": "Gap Assessment",
+    "history": [
+      {
+        "stage": "Gap Assessment",
+        "status": "Started",
+        "timestamp": "2026-12-18T05:11:47.538722+00:00"
+      }
+    ],
+    "updated_at": "2026-12-18T05:11:47.538745+00:00"
+  },
+  {
+    "id": "WF-c7604968",
+    "type": "Onboarding",
+    "dataset_id": "DS-NEW",
+    "dataset_name": "Product Master",
+    "status": "In progress",
+    "stage": "Discovery",
+    "history": [
+      {
+        "stage": "Discovery",
+        "status": "Started",
+        "timestamp": "2026-12-18T05:12:53.116436+00:00"
+      }
+    ],
+    "updated_at": "2026-12-18T05:12:53.116462+00:00"
+  },
+  {
+    "id": "WF-c6b80921",
+    "type": "Remediation",
+    "dataset_id": "DS-100",
+    "dataset_name": "Customer Master",
+    "status": "In progress",
+    "stage": "Gap Assessment",
+    "history": [
+      {
+        "stage": "Gap Assessment",
+        "status": "Started",
+        "timestamp": "2026-12-18T05:12:53.142503+00:00"
+      }
+    ],
+    "updated_at": "2026-12-18T05:12:53.142526+00:00"
+  },
+  {
+    "id": "WF-66822950",
+    "type": "Onboarding",
+    "dataset_id": "DS-NEW",
+    "dataset_name": "Product Master",
+    "status": "In progress",
+    "stage": "Discovery",
+    "history": [
+      {
+        "stage": "Discovery",
+        "status": "Started",
+        "timestamp": "2026-12-18T05:14:24.548489+00:00"
+      }
+    ],
+    "updated_at": "2026-12-18T05:14:24.548509+00:00"
+  },
+  {
+    "id": "WF-3ea204c9",
+    "type": "Remediation",
+    "dataset_id": "DS-100",
+    "dataset_name": "Customer Master",
+    "status": "In progress",
+    "stage": "Gap Assessment",
+    "history": [
+      {
+        "stage": "Gap Assessment",
+        "status": "Started",
+        "timestamp": "2026-12-18T05:14:24.576349+00:00"
+      }
+    ],
+    "updated_at": "2026-12-18T05:14:24.576371+00:00"
+  },
+  {
+    "id": "WF-f690b7a0",
+    "type": "Onboarding",
+    "dataset_id": "DS-NEW",
+    "dataset_name": "Product Master",
+    "status": "In progress",
+    "stage": "Discovery",
+    "history": [
+      {
+        "stage": "Discovery",
+        "status": "Started",
+        "timestamp": "2026-12-18T05:16:49.436215+00:00"
+      }
+    ],
+    "updated_at": "2026-12-18T05:16:49.436239+00:00"
+  },
+  {
+    "id": "WF-7f06a3c2",
+    "type": "Remediation",
+    "dataset_id": "DS-100",
+    "dataset_name": "Customer Master",
+    "status": "In progress",
+    "stage": "Gap Assessment",
+    "history": [
+      {
+        "stage": "Gap Assessment",
+        "status": "Started",
+        "timestamp": "2026-12-18T05:16:49.461955+00:00"
+      }
+    ],
+    "updated_at": "2026-12-18T05:16:49.461976+00:00"
+  },
+  {
+    "id": "WF-0927ddbf",
+    "type": "Onboarding",
+    "dataset_id": "DS-NEW",
+    "dataset_name": "Product Master",
+    "status": "In progress",
+    "stage": "Discovery",
+    "history": [
+      {
+        "stage": "Discovery",
+        "status": "Started",
+        "timestamp": "2026-12-18T05:18:54.098376+00:00"
+      }
+    ],
+    "updated_at": "2026-12-18T05:18:54.098409+00:00"
+  },
+  {
+    "id": "WF-3da2481b",
+    "type": "Remediation",
+    "dataset_id": "DS-100",
+    "dataset_name": "Customer Master",
+    "status": "In progress",
+    "stage": "Gap Assessment",
+    "history": [
+      {
+        "stage": "Gap Assessment",
+        "status": "Started",
+        "timestamp": "2026-12-18T05:18:54.124370+00:00"
+      }
+    ],
+    "updated_at": "2026-12-18T05:18:54.124399+00:00"
+  },
+  {
+    "id": "WF-974bcfac",
+    "type": "Onboarding",
+    "dataset_id": "DS-NEW",
+    "dataset_name": "Product Master",
+    "status": "In progress",
+    "stage": "Discovery",
+    "history": [
+      {
+        "stage": "Discovery",
+        "status": "Started",
+        "timestamp": "2026-12-18T05:19:52.749051+00:00"
+      }
+    ],
+    "updated_at": "2026-12-18T05:19:52.749071+00:00"
+  },
+  {
+    "id": "WF-542a3a1c",
+    "type": "Remediation",
+    "dataset_id": "DS-100",
+    "dataset_name": "Customer Master",
+    "status": "In progress",
+    "stage": "Gap Assessment",
+    "history": [
+      {
+        "stage": "Gap Assessment",
+        "status": "Started",
+        "timestamp": "2026-12-18T05:19:52.777414+00:00"
+      }
+    ],
+    "updated_at": "2026-12-18T05:19:52.777434+00:00"
+  },
+  {
+    "id": "WF-13f75191",
+    "type": "Onboarding",
+    "dataset_id": "DS-NEW",
+    "dataset_name": "Product Master",
+    "status": "In progress",
+    "stage": "Discovery",
+    "history": [
+      {
+        "stage": "Discovery",
+        "status": "Started",
+        "timestamp": "2026-12-18T05:21:33.451188+00:00"
+      }
+    ],
+    "updated_at": "2026-12-18T05:21:33.451212+00:00"
+  },
+  {
+    "id": "WF-72a1e666",
+    "type": "Remediation",
+    "dataset_id": "DS-100",
+    "dataset_name": "Customer Master",
+    "status": "In progress",
+    "stage": "Gap Assessment",
+    "history": [
+      {
+        "stage": "Gap Assessment",
+        "status": "Started",
+        "timestamp": "2026-12-18T05:21:33.480325+00:00"
+      }
+    ],
+    "updated_at": "2026-12-18T05:21:33.480350+00:00"
+  },
+  {
+    "id": "WF-cc117368",
+    "type": "Onboarding",
+    "dataset_id": "DS-NEW",
+    "dataset_name": "Product Master",
+    "status": "In progress",
+    "stage": "Discovery",
+    "history": [
+      {
+        "stage": "Discovery",
+        "status": "Started",
+        "timestamp": "2026-12-18T05:23:07.456298+00:00"
+      }
+    ],
+    "updated_at": "2026-12-18T05:23:07.456321+00:00"
+  },
+  {
+    "id": "WF-ea2d6d68",
+    "type": "Remediation",
+    "dataset_id": "DS-100",
+    "dataset_name": "Customer Master",
+    "status": "In progress",
+    "stage": "Gap Assessment",
+    "history": [
+      {
+        "stage": "Gap Assessment",
+        "status": "Started",
+        "timestamp": "2026-12-18T05:23:07.479258+00:00"
+      }
+    ],
+    "updated_at": "2026-12-18T05:23:07.479278+00:00"
+  },
+  {
+    "id": "WF-0d9a68f7",
+    "type": "Onboarding",
+    "dataset_id": "DS-NEW",
+    "dataset_name": "Product Master",
+    "status": "In progress",
+    "stage": "Discovery",
+    "history": [
+      {
+        "stage": "Discovery",
+        "status": "Started",
+        "timestamp": "2026-12-18T05:24:48.376275+00:00"
+      }
+    ],
+    "updated_at": "2026-12-18T05:24:48.376300+00:00"
+  },
+  {
+    "id": "WF-c6b59ee4",
+    "type": "Remediation",
+    "dataset_id": "DS-100",
+    "dataset_name": "Customer Master",
+    "status": "In progress",
+    "stage": "Gap Assessment",
+    "history": [
+      {
+        "stage": "Gap Assessment",
+        "status": "Started",
+        "timestamp": "2026-12-18T05:24:48.403343+00:00"
+      }
+    ],
+    "updated_at": "2026-12-18T05:24:48.403366+00:00"
+  },
+  {
+    "id": "WF-05365f02",
+    "type": "Onboarding",
+    "dataset_id": "DS-NEW",
+    "dataset_name": "Product Master",
+    "status": "In progress",
+    "stage": "Discovery",
+    "history": [
+      {
+        "stage": "Discovery",
+        "status": "Started",
+        "timestamp": "2026-12-18T05:25:07.334182+00:00"
+      }
+    ],
+    "updated_at": "2026-12-18T05:25:07.334204+00:00"
+  },
+  {
+    "id": "WF-400b094d",
+    "type": "Remediation",
+    "dataset_id": "DS-100",
+    "dataset_name": "Customer Master",
+    "status": "In progress",
+    "stage": "Gap Assessment",
+    "history": [
+      {
+        "stage": "Gap Assessment",
+        "status": "Started",
+        "timestamp": "2026-12-18T05:25:07.367102+00:00"
+      }
+    ],
+    "updated_at": "2026-12-18T05:25:07.367124+00:00"
+  },
+  {
+    "id": "WF-75196cc2",
+    "type": "Onboarding",
+    "dataset_id": "DS-100",
+    "dataset_name": "Customer Master",
+    "status": "In progress",
+    "stage": "Gap Assessment",
+    "readiness": "Gap Assessment",
+    "history": [
+      {
+        "stage": "Discovery",
+        "status": "Started",
+        "timestamp": "2026-12-18T05:30:24.642411+00:00"
+      },
+      {
+        "stage": "Discovered",
+        "status": "In progress",
+        "timestamp": "2026-12-18T05:30:31.130806+00:00",
+        "capability": "CAT-03"
+      },
+      {
+        "stage": "Profiled",
+        "status": "In progress",
+        "timestamp": "2026-12-18T05:30:39.898712+00:00",
+        "capability": "CAT-08"
+      },
+      {
+        "stage": "Gap Assessment",
+        "status": "In progress",
+        "timestamp": "2026-12-18T05:30:42.707492+00:00",
+        "capability": "CAT-02"
+      }
+    ],
+    "updated_at": "2026-12-18T05:30:42.707509+00:00",
+    "stage_outputs": {
+      "Discovered": {
+        "capability": "CAT-03",
+        "summary": "Technical metadata acquired",
+        "timestamp": "2026-12-18T05:30:31.130769+00:00",
+        "mode": "SIMULATED"
+      },
+      "Profiled": {
+        "capability": "CAT-08",
+        "summary": "Governance requirements identified",
+        "timestamp": "2026-12-18T05:30:39.898692+00:00",
+        "mode": "SIMULATED"
+      },
+      "Gap Assessment": {
+        "capability": "CAT-02",
+        "summary": "Metadata gaps assessed",
+        "timestamp": "2026-12-18T05:30:42.707450+00:00",
+        "mode": "SIMULATED"
+      }
+    },
+    "next_action": "Continue to the next onboarding stage"
+  },
+  {
+    "id": "WF-fca033b6",
+    "type": "Onboarding",
+    "dataset_id": "DS-NEW",
+    "dataset_name": "Product Master",
+    "status": "In progress",
+    "stage": "Discovery",
+    "history": [
+      {
+        "stage": "Discovery",
+        "status": "Started",
+        "timestamp": "2026-12-18T05:31:10.730986+00:00"
+      }
+    ],
+    "updated_at": "2026-12-18T05:31:10.731007+00:00"
+  },
+  {
+    "id": "WF-9b6b43c7",
+    "type": "Remediation",
+    "dataset_id": "DS-100",
+    "dataset_name": "Customer Master",
+    "status": "In progress",
+    "stage": "Gap Assessment",
+    "history": [
+      {
+        "stage": "Gap Assessment",
+        "status": "Started",
+        "timestamp": "2026-12-18T05:31:10.761498+00:00"
+      }
+    ],
+    "updated_at": "2026-12-18T05:31:10.761542+00:00"
+  },
+  {
+    "id": "WF-a816c60b",
+    "type": "Onboarding",
+    "dataset_id": "DS-100",
+    "dataset_name": "Customer Master",
+    "status": "In progress",
+    "stage": "Discovered",
+    "readiness": "Discovered",
+    "history": [
+      {
+        "stage": "Discovery",
+        "status": "Started",
+        "timestamp": "2026-12-18T05:32:01.566164+00:00"
+      },
+      {
+        "stage": "Discovered",
+        "status": "In progress",
+        "timestamp": "2026-12-18T05:32:41.374183+00:00",
+        "capability": "CAT-03"
+      }
+    ],
+    "updated_at": "2026-12-18T05:32:41.374202+00:00",
+    "stage_outputs": {
+      "Discovered": {
+        "capability": "CAT-03",
+        "summary": "Technical metadata acquired",
+        "timestamp": "2026-12-18T05:32:41.374144+00:00",
+        "mode": "SIMULATED"
+      }
+    },
+    "next_action": "Continue to the next onboarding stage"
+  },
+  {
+    "id": "WF-73ef6036",
+    "type": "Onboarding",
+    "dataset_id": "DS-100",
+    "dataset_name": "Customer Master",
+    "status": "In progress",
+    "stage": "Ownership",
+    "readiness": "Ownership",
+    "history": [
+      {
+        "stage": "Discovery",
+        "status": "Started",
+        "timestamp": "2026-12-18T06:04:30.504093+00:00"
+      },
+      {
+        "stage": "Discovered",
+        "status": "In progress",
+        "timestamp": "2026-12-18T06:04:38.243786+00:00",
+        "capability": "CAT-03"
+      },
+      {
+        "stage": "Profiled",
+        "status": "In progress",
+        "timestamp": "2026-12-18T06:04:41.473970+00:00",
+        "capability": "CAT-08"
+      },
+      {
+        "stage": "Gap Assessment",
+        "status": "In progress",
+        "timestamp": "2026-12-18T06:04:42.175753+00:00",
+        "capability": "CAT-02"
+      },
+      {
+        "stage": "Evidence",
+        "status": "In progress",
+        "timestamp": "2026-12-18T06:04:43.224195+00:00",
+        "capability": "CAT-09/CAT-10"
+      },
+      {
+        "stage": "Ownership",
+        "status": "In progress",
+        "timestamp": "2026-12-18T06:04:45.309197+00:00",
+        "capability": "CAT-07"
+      }
+    ],
+    "updated_at": "2026-12-18T06:04:45.309202+00:00",
+    "stage_outputs": {
+      "Discovered": {
+        "capability": "CAT-03",
+        "summary": "Technical metadata acquired",
+        "timestamp": "2026-12-18T06:04:38.243750+00:00",
+        "mode": "SIMULATED"
+      },
+      "Profiled": {
+        "capability": "CAT-08",
+        "summary": "Governance requirements identified",
+        "timestamp": "2026-12-18T06:04:41.473945+00:00",
+        "mode": "SIMULATED"
+      },
+      "Gap Assessment": {
+        "capability": "CAT-02",
+        "summary": "Metadata gaps assessed",
+        "timestamp": "2026-12-18T06:04:42.175724+00:00",
+        "mode": "SIMULATED"
+      },
+      "Evidence": {
+        "capability": "CAT-09/CAT-10",
+        "summary": "Lineage and data quality evidence collected",
+        "timestamp": "2026-12-18T06:04:43.224170+00:00",
+        "mode": "SIMULATED"
+      },
+      "Ownership": {
+        "capability": "CAT-07",
+        "summary": "Ownership confirmed",
+        "timestamp": "2026-12-18T06:04:45.309183+00:00",
+        "mode": "SIMULATED"
+      }
+    },
+    "next_action": "Continue to the next onboarding stage"
+  },
+  {
+    "id": "CONV-0aa83f55",
+    "title": "I want to onboard Customer Master",
+    "messages": [
+      {
+        "role": "user",
+        "content": "I want to onboard Customer Master",
+        "timestamp": "2026-12-18T06:23:30.045856+00:00"
+      },
+      {
+        "role": "assistant",
+        "content": "I started onboarding for Customer Master. CAT-01 discovery is complete; review the CDGC and Unity Catalog evidence below.",
+        "timestamp": "2026-12-18T06:23:30.045915+00:00",
+        "structured_response": {
+          "dataset_name": "Customer Master",
+          "discovery": {
+            "search_keys": {
+              "object_name": "Customer Master"
+            },
+            "overall_result": "found",
+            "cdgc": [],
+            "unity_catalog": [
+              {
+                "source": "Unity Catalog",
+                "full_name": "enterprise.customer_master",
+                "name": "Customer Master",
+                "found": true,
+                "identifier": "enterprise.customer_master",
+                "match_type": "exact",
+                "score": 100,
+                "technical_metadata": {
+                  "columns": [
+                    {
+                      "name": "customer_id",
+                      "type": "string"
+                    },
+                    {
+                      "name": "name",
+                      "type": "string"
+                    },
+                    {
+                      "name": "email",
+                      "type": "string"
+                    }
+                  ],
+                  "source": "Unity Catalog"
+                },
+                "owner": "Data Steward Team",
+                "tags": [],
+                "has_lineage": false,
+                "evidence": {
+                  "keys": [
+                    "object_name"
+                  ],
+                  "read_at": "2026-12-18T06:23:30.010813+00:00"
+                }
+              }
+            ],
+            "ranked_matches": [
+              {
+                "source": "Unity Catalog",
+                "full_name": "enterprise.customer_master",
+                "name": "Customer Master",
+                "found": true,
+                "identifier": "enterprise.customer_master",
+                "match_type": "exact",
+                "score": 100,
+                "technical_metadata": {
+                  "columns": [
+                    {
+                      "name": "customer_id",
+                      "type": "string"
+                    },
+                    {
+                      "name": "name",
+                      "type": "string"
+                    },
+                    {
+                      "name": "email",
+                      "type": "string"
+                    }
+                  ],
+                  "source": "Unity Catalog"
+                },
+                "owner": "Data Steward Team",
+                "tags": [],
+                "has_lineage": false,
+                "evidence": {
+                  "keys": [
+                    "object_name"
+                  ],
+                  "read_at": "2026-12-18T06:23:30.010813+00:00"
+                }
+              }
+            ],
+            "cdgc_decides": true,
+            "disclaimer": "SIMULATED read-only discovery; no metastore search."
+          },
+          "workflow": {
+            "id": "WF-6c38ef28",
+            "type": "Onboarding",
+            "dataset_id": "DS-100",
+            "dataset_name": "Customer Master",
+            "status": "In progress",
+            "stage": "Discovery",
+            "readiness": "Discovered",
+            "history": [
+              {
+                "stage": "Discovery",
+                "status": "Started",
+                "timestamp": "2026-12-18T06:23:30.013643+00:00"
+              }
+            ],
+            "updated_at": "2026-12-18T06:23:30.013674+00:00"
+          }
+        },
+        "intent": "new_onboarding"
+      }
+    ],
+    "context": {},
+    "updated_at": "2026-12-18T06:23:30.045931+00:00"
+  }
+]
