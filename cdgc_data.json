@@ -1,0 +1,90 @@
+{
+  "_comment": "Mock CDGC. Each asset links to Unity Catalog through uc_full_name.",
+  "cdgc_assets": [
+    {
+      "asset_id": "cdgc-1001",
+      "name": "customer_orders",
+      "description": "Orders placed by customers",
+      "asset_class": "Table",
+      "source_system": "Databricks",
+      "uc_full_name": "sales_prod.curated.customer_orders",
+      "domain": "Sales",
+      "owner": "a.rao@corp.com",
+      "steward": "steward.orders@corp.com",
+      "classifications": [],
+      "custom_attributes": {
+        "retentionPolicy": "7 years"
+      },
+      "columns": [
+        {"name": "order_id", "description": "Order key"},
+        {"name": "customer_id", "description": null},
+        {"name": "order_date", "description": null},
+        {"name": "amount", "description": "Order value"}
+      ],
+      "glossary_links": [
+        "Order",
+        "Customer"
+      ]
+    },
+    {
+      "asset_id": "cdgc-1002",
+      "name": "customer_master",
+      "description": "Golden customer records",
+      "asset_class": "Table",
+      "source_system": "Databricks",
+      "uc_full_name": "sales_prod.curated.customer_master",
+      "domain": "Sales",
+      "owner": "m.lee@corp.com",
+      "steward": null,
+      "classifications": [],
+      "custom_attributes": {},
+      "columns": [
+        {"name": "customer_id", "description": "Customer key"},
+        {"name": "customer_name", "description": null},
+        {"name": "email", "description": null}
+      ],
+      "glossary_links": [
+        "Customer"
+      ]
+    },
+    {
+      "asset_id": "cdgc-3001",
+      "name": "customer_orders",
+      "description": "Marketing copy of customer orders",
+      "asset_class": "Table",
+      "source_system": "Databricks",
+      "uc_full_name": "marketing_prod.curated.customer_orders",
+      "domain": "Marketing",
+      "owner": "j.diaz@corp.com",
+      "glossary_links": [
+        "Campaign Order"
+      ]
+    },
+    {
+      "asset_id": "cdgc-2001",
+      "name": "legacy_budget",
+      "description": "Budget extract from SAP",
+      "asset_class": "Table",
+      "source_system": "SAP",
+      "uc_full_name": null,
+      "domain": "Finance",
+      "owner": "f.klein@corp.com",
+      "glossary_links": [
+        "Budget"
+      ]
+    },
+    {
+      "asset_id": "cdgc-4001",
+      "name": "vendor_contracts",
+      "description": "Vendor contract register",
+      "asset_class": "Table",
+      "source_system": "Databricks",
+      "uc_full_name": "finance_prod.curated.vendor_contracts",
+      "domain": "Finance",
+      "owner": "f.klein@corp.com",
+      "glossary_links": [
+        "Contract"
+      ]
+    }
+  ]
+}

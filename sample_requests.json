@@ -1,0 +1,9 @@
+[
+  {"case": "1_exact_in_both",       "unity_catalog_full_name": "sales_prod.curated.customer_orders"},
+  {"case": "2_by_cdgc_asset_id",    "asset_id": "cdgc-1002"},
+  {"case": "3_unity_catalog_only",  "unity_catalog_full_name": "hr_dev.staging.employee_roster"},
+  {"case": "4_cdgc_only_non_databricks", "source_system": "SAP", "object_name": "legacy_budget"},
+  {"case": "5_cdgc_refs_missing_uc_object", "asset_id": "cdgc-4001"},
+  {"case": "6_name_only_needs_choice", "object_name": "customer_orders"},
+  {"case": "7_not_found",           "object_name": "supplier_scorecard", "source_system": "Databricks"}
+]
